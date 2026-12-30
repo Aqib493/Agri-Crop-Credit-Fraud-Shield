@@ -1,0 +1,6 @@
+model,precision,recall,f1,pr_auc,tn,fp,fn,tp
+Baseline: Majority,0.0,0.0,0.0,0.022,3912,0,88,0
+Logistic Regression (Default),0.9437,0.7614,0.8428,0.9289,3908,4,21,67
+Logistic Regression (Balanced),0.4693,0.9545,0.6292,0.9264,3817,95,4,84
+Random Forest (Balanced),0.6797,0.9886,0.8056,0.9094,3871,41,1,87
+Isolation Forest (Anomaly),0.2989,0.2955,0.2971,0.2644,3851,61,62,26
